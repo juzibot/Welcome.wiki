@@ -24,9 +24,6 @@
     + [5.3.padplus项目地址（基于ipad协议）](#53padplus-------ipad---)
     + [5.4.macpro项目地址（基于mac协议）](#54macpro-------mac---)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
-
 
 #### 0.摘要
 本文档将包括：Wechaty 的 API 中英文文档、各个项目链接、多个协议的使用说明、Web协议不能使用情况下如何申请其他协议Token等内容。
