@@ -4,10 +4,11 @@
 
 [toc]
 
-<br>
+
 #### 0.摘要
 本文档将包括：Wechaty 的 API 中英文文档、各个项目链接、多个协议的使用说明、Web协议不能使用情况下如何申请其他协议Token等内容。
 本文档将定期更新，提问之前请按照目录，筛选阅读，如果其不能解决你的问题，可以在Wechaty Developers' Home 开发者社群提问，或直接与 Juzi BOT（微信号：botorange_yeah）进行沟通。
+
 #### 1.Token 的功能和申请
 ##### 1.1.Token 能够做什么？
 Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证技术，是句子互动公司基于 Wechaty 的 Puppet 实现插件对云服务 API 的授权账号。
