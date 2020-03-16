@@ -1,8 +1,8 @@
 ### Wechaty Token 申请及使用文档和常见问题 
 
 - [0.摘要](#0摘要)
-- [1.Token 的功能和申请](#1token-)
-  - [1.1.Token 能够做什么？](#11token-)
+- [1.Token 的功能和申请](#1Token 的功能和申请)
+  - [1.1.Token 能够做什么？](#11Token 能够做什么)
   - [1.2.Token 与微信号的关系是什么？](#12token-)
   - [1.3.免费 Token 和付费 Token 的区别？](#13-token--token-)
 - [2.如何申请免费Token](#2token)
