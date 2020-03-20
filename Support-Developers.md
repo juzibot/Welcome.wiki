@@ -113,3 +113,4 @@ Here is the developer list who have already got the free token:
 | ![vitro](https://avatars0.githubusercontent.com/u/22818616) <br /> [vitro](https://github.com/gyco) | A Program Engineer wants to do str for this world| Through building automatic tools by wechaty,I will publish a project for guys who want`s to use wechat more efficient supports group manage,automatic reply msg and etc... |
 | ![aiyoudiao](https://avatars1.githubusercontent.com/u/60660505) <br /> [aiyoudiao](https://github.com/aiyoudiao) | 一位大前端开发工程师 | 好友验证、私聊关键字回复、自动聊天、加群自动欢迎您。群消息管理：消息入库、敏感词警告。统计的可视化展示。定时任务： 签到、节日群发祝福语。 |
 | ![Kelly Cheng](https://avatars2.githubusercontent.com/u/20569868) <br /> [Kelly Cheng](https://github.com/hkenter) | 打杂工程师 | 希望助力关于Business Of Usual运维场景产生的数据、监控、分析等工作,尤其针对碎片化响应,应急响应等场景 |
+| ![taisoulx](https://avatars2.githubusercontent.com/u/24308389) <br /> [taisoulx](https://github.com/taisoulx) | 野生程序爱好者 | 希望基于实现群任务管理、群自动统计、自动聊天等能力 |
