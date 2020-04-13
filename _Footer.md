@@ -1,3 +1,3 @@
-I am a web developer from beijing, China.
+noob developer from GuangZhou, China.
 
-We would like to try to use wechaty to help our team manage WeChat group, reply some information automatically.
+I hope to use wechaty to solve a lot of transfer and push work in the cps business.
