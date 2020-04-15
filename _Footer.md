@@ -1,3 +1,2 @@
-I am a web developer from Beijing,China.
-
-I hope to use wechaty to solve a lot of work in the some business.
+I am a Nodejs、web、JAVA developer.
+make interesting things. make the world better.
