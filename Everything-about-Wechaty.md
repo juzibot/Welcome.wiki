@@ -59,14 +59,14 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 审核将尽量在当天进行，未通过的审核将有明确说明，反之则只是在审核进度中，耐心等待即可。  
 ##### 2.4.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者
 在提供有效期 15 天的 Token 后，我们期待开发者将 MVP （最小可行化产品）代码在 Github 中开源，并储存在一个 public repo 中。 
-此外，开发者需要在 README 最显著位置（通常为标题旁）添加：
+句子互动将其 fork 后，对应代码将被大量开发者关注，有机会扩大您的影响力。我们也将同时为您提供 1 年有效期的 Token，并在到期之后可以继续无限期续时。 
+此外，开发者需要在 README 最显著位置（通常为标题旁）添加：  
 ```
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 [![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/chatie/wechaty)
 ``` 
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
-[![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/chatie/wechaty)  
-句子互动将其 fork 后，对应代码将被大量开发者关注，有机会扩大您的影响力。我们也将同时为您提供 1 年有效期的 Token，并在到期之后可以继续无限期续时。  
+[![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/chatie/wechaty)   
 ##### 2.5.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者
 在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.github.io)中即可。  
 提交博客之后，将成为 Wechaty 的核心 contributor，将被Juzi BOT（微信号：botorange_yeah）拉入 Wechaty 核心群，与 Wechaty 的开发者们进行更深度的交流沟通。
