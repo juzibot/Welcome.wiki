@@ -98,7 +98,7 @@ npm install wechaty-puppet-padplus@latest
 英文版：https://wechaty.js.org/
 中文版：https://wechaty.js.org/v/zh/
 
-##### 5.2.wechaty项目地址：
+##### 5.2.wechaty项目地址
 https://github.com/wechaty/wechaty
 
 ##### 5.3.padplus项目地址（基于ipad协议）
