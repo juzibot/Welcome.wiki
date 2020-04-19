@@ -6,10 +6,11 @@
   - [1.2.Token 与微信号的关系是什么？](#12token-与微信号的关系是什么)
   - [1.3.免费 Token 和付费 Token 的区别？](#13免费-Token-和付费-Token-的区别)
 - [2.如何申请免费Token](#2如何申请免费token)
-  - [2.1.填写开源激励计划申请表和项目信息](#21填写开源激励计划申请表和项目信息)
-  - [2.2.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者](#2.2.通过审核后领取-15-天试用-Token-成为开源激励计划试用开发者)
-  - [2.3.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者](#23提交源代码后领取长期使用-Token-成为开源激励计划长期参与者)
-  - [2.4.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者](#24在-Wechaty-社区提交博客并加入核心群成为-Wechaty-核心参与者)
+  - [2.1.流程概述](#21流程概述)
+  - [2.2.填写开源激励计划申请表和项目信息](#22填写开源激励计划申请表和项目信息)
+  - [2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者](#23通过审核后领取-15-天试用-Token-成为开源激励计划试用开发者)
+  - [2.4.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者](#24提交源代码后领取长期使用-Token-成为开源激励计划长期参与者)
+  - [2.5.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者](#25在-Wechaty-社区提交博客并加入核心群成为-Wechaty-核心参与者)
 - [3.如何申请付费Token](#3如何申请付费Token)
   - [3.1.填写 Token 申请审核表](#31填写-Token-申请审核表)
   - [3.2.领取 3 天的试用 Token](#32领取-3-天的试用-Token)
@@ -21,9 +22,10 @@
   - [4.4.登录地址显示为北京，数据是否经过句子互动服务器？](#44登录地址显示为北京数据是否经过句子互动服务器)
 - [5.开发资源](#5)
   - [5.1.API文档链接：](#51API文档链接)
-  - [5.2.wechaty项目地址：](#52wechaty项目地址)
+  - [5.2.Wechaty 项目地址](5.2.Wechaty-项目地址)
   - [5.3.padplus项目地址（基于ipad协议）](#53padplus项目地址基于ipad协议)
   - [5.4.macpro项目地址（基于mac协议）](#54macpro项目地址基于mac协议)
+  - [5.5.Wechaty 博客](#55Wechaty-博客)
 
 
 #### 0.摘要
@@ -42,19 +44,23 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 免费 Token 基于开源激励计划申请得到，详见下文「2.如何申请免费 Token」；付费 Token 为直接按月支付云服务费用，详见下文「3.如何申请付费 Token」。
 <br>
 #### 2.免费Token：参与开源激励计划
+##### 2.1.流程概述  
+1. 领取 15 天免费 Token 用于 MVP 版本开发（关键评价指标：是否填写开源激励计划申请表和项目信息）  
+2. 领取长期有效 Token 用于项目长期维护（关键评价指标：是否提交开源代码的Github public repo 并在 README 中添加 Wechaty 项目标识和开源激励计划标识）
+3. 进入 Wechaty 核心群并与主创团队交流（关键评价指标：是否在wechaty.github.io提交博客介绍项目情况）
 
-##### 2.1.填写开源激励计划申请表和项目信息
+##### 2.2.填写开源激励计划申请表和项目信息
 为了参与开源激励计划，需要开发者分别填写两个表单，填写完成后联系Juzi BOT（微信号：botorange_yeah）或等待其主动联系均可。  
 其一，直接填写： [句子互动 Wechaty Token 申请审核表 ](https://juzibot.wjx.cn/jq/55789515.aspx)。
 其二，在Support Developers表格最下方，使用英文填写要申请的项目信息： [Support Developers](https://github.com/juzibot/Welcome/wiki/Support-Developers)。
-##### 2.2.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
+##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：botorange_yeah）将依照开源激励计划申请表中的联系方式主动联系。
 在确认开发场景目前没有完整的解决方案，需要使用 Wechaty 、且不涉及色情、赌博、暴力及其他灰色场景、并愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。
 审核将尽量在当天进行，未通过的审核将有明确说明，反之则只是在审核进度中，耐心等待即可。
-##### 2.3.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者
+##### 2.4.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者
 在提供有效期 15 天的 Token 后，我们期待开发者将 MVP （最小可行化产品）代码在 Github 中开源，并储存在一个 public repo 中。  
 句子互动将其 fork 后，对应代码将被大量开发者关注，有机会扩大您的影响力。我们也将同时为您提供 1 年有效期的 Token，并在到期之后可以继续无限期续时。  
-##### 2.4.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者
+##### 2.5.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者
 在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.github.io)中即可。  
 提交博客之后，将成为 Wechaty 的核心 contributor，将被Juzi BOT（微信号：botorange_yeah）拉入 Wechaty 核心群，与 Wechaty 的开发者们进行更深度的交流沟通。
 <br>
@@ -94,14 +100,17 @@ npm install wechaty-puppet-padplus@latest
 
 
 #### 5.开发资源
-##### 5.1.API文档链接：
+##### 5.1.API 文档链接
 英文版：https://wechaty.js.org/
 中文版：https://wechaty.js.org/v/zh/
 
-##### 5.2.wechaty项目地址
+##### 5.2.Wechaty 项目地址
 https://github.com/wechaty/wechaty
 
-##### 5.3.padplus项目地址（基于ipad协议）
+##### 5.3.padplus 项目地址（基于ipad协议）
 https://github.com/wechaty/wechaty-puppet-padplus
-##### 5.4.macpro项目地址（基于mac协议）
+##### 5.4.macpro 项目地址（基于mac协议）
 https://github.com/juzibot/wechaty-puppet-macpro
+
+##### 5.5.Wechaty 博客
+https://wechaty.github.io/  
