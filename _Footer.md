@@ -1,3 +1,3 @@
 Developer | Bio | Chatbot Scenario
 -- | -- | --
-Jaz | A developer,a gopher.Focus on background development, proficient in network protocol layer interaction principles. | I hope to use wechaty to develop an ordinary chat group into an automated consulting group. 
+lbshang | python程序员 | 我希望将wechaty用在多个用户群的管理和消息转发上，减少时间成本. 
