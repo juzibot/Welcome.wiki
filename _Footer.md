@@ -1,3 +1,3 @@
 Developer | Bio | Chatbot Scenario
 -- | -- | --
-lbshang | a developer from JiNan | 我希望将wechaty用在多个用户群的管理和消息转发上，减少时间成本. 
+uutan | I'm a developer from Kbytes. | I hope to use wechaty in the management and message forwarding of multiple user groups to reduce the time cost 
