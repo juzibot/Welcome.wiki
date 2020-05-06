@@ -1,3 +1,3 @@
 Developer | Bio | Chatbot Scenario
 -- | -- | --
-Kylin93CN | I'm a developer from RuanTong HZ. | I  trying to solve the user WeChat group management of merchants with wechaty.
+renjiayue | I'm a java developer from ShangHai. | I want to use wechat robot to solve passive marketing problems,and a more humanized marketing plan.
