@@ -24,7 +24,7 @@
   - [5.1.API文档链接：](#51API文档链接)
   - [5.2.Wechaty 项目地址](#52wechaty-项目地址)
   - [5.3.padplus项目地址（基于ipad协议）](#53padplus-项目地址基于ipad协议)
-  - [5.4.macpro项目地址（基于mac协议）](#54macpro项目地址基于mac协议)
+  - [5.4.macpro项目地址（基于mac协议）](#54macpro-项目地址基于mac协议)
   - [5.5.Wechaty 博客](#55Wechaty-博客)
 
 #### 0.摘要
