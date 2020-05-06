@@ -1,1 +1,0 @@
-Friend verification, private chat keyword reply, automatic chat, group automatically welcome you. Regular task: daily sentence, holiday blessing, multi-group message sending.
