@@ -52,7 +52,8 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 ##### 2.2.填写开源激励计划申请表和项目信息
 为了参与开源激励计划，需要开发者分别填写两个表单，填写完成后联系Juzi BOT（微信号：botorange_yeah）或等待其主动联系均可。  
 其一，直接填写： [句子互动 Wechaty Token 申请审核表 ](https://juzibot.wjx.cn/jq/55789515.aspx)。
-其二，在Support Developers表格最下方，使用英文填写要申请的项目信息： [Support Developers](https://github.com/juzibot/Welcome/wiki/Support-Developers)。
+其二，在Support Developers表格最下方，使用英文填写要申请的项目信息： [Support Developers](https://github.com/juzibot/Welcome/wiki/Support-Developers)。  
+需要注意，其并非在当前 wiki 界面或直接在此页面footer处添加信息，而是在Support Developers页面内的表格中填写。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：botorange_yeah）将依照开源激励计划申请表中的联系方式主动联系。  
 在确认开发场景目前没有完整的解决方案，需要使用 Wechaty 、且不涉及色情、赌博、暴力及其他灰色场景、并愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
