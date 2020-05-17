@@ -1,0 +1,1 @@
+I want to use wechat robot to automatically pull friends into the group, and intend to connect with Taobao alliance interface to complete automatic promotion in wechat group
