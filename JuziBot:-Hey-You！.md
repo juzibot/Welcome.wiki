@@ -1,7 +1,7 @@
 此文档为添加Wechaty开源框架的运营机器人 JuziBot 的流程。
 
 
-如果你是JuziBot的老用户，请直接阅读
+如果你是JuziBot的老用户，请直接阅读[老用户指南](https://github.com/juzibot/Welcome/wiki/JuziBot:-Hey-You%EF%BC%81#2-juzibot%E7%9A%84%E8%80%81%E7%94%A8%E6%88%B7)
 除了一些常见问题的自动回复，拉群等功能，运营人员也会在每天的17:00-19:00间，人工审核开源激励计划的申请，发放token。
 
 
