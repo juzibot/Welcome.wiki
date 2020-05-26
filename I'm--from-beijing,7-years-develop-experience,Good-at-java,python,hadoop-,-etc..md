@@ -1,1 +1,0 @@
-In the first step, I am going to do a function of automatic reply for WeChat small program, and then a function of WeChat to watermark, which can help me manage my public account group, community group and so on
