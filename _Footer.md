@@ -1,2 +1,0 @@
-| ![dawnyu](https://avatars1.githubusercontent.com/u/8233022?s=460&u=4c1ff8dbcbb47a9fca878bd92a5af0d46e0a77ce&v=4)<br />[dawnyu](https://github.com/dawnyu) | 
-I am a front-end engineer from Shanghai. | I usually need to do a lot of WeChat development needs. I hope wechaty can improve my development efficiency on WeChat robots.|
