@@ -69,9 +69,6 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 提交博客之后，将成为 Wechaty 的核心 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
 <br>
 #### 3.付费Token：直接咨询商务购买
-##### 3.1.填写 Token 申请审核表
-请按照提示填写 [句子互动 Wechaty Token 申请审核表 ](https://juzibot.wjx.cn/jq/55789515.aspx)。
-##### 3.3.支付并获取长期 Token
 支付相关政策信息，请在 Juzi BOT（微信号：botorange_yeah）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
 <br>
 #### 4.更多常见问题
