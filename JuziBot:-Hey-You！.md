@@ -60,6 +60,7 @@ Wechaty 同时推出【开源激励计划2.0】，如果开发者能够为Wechat
 
 如果你觉得精力有限，可以直接回复【付费】进入直接购买 Token 流程。
 
+[Wechaty开源激励计划2.0申请表](https://juzibot.wjx.cn/jq/80103105.aspx)
 
 #### 3. Wechaty 提供的功能
 
