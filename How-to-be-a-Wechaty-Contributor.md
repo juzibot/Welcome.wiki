@@ -11,6 +11,6 @@
 - 参与 Go-Wechaty 开发：https://github.com/wechaty/go-wechaty
 - 发布Wechaty Plugin并提交：https://github.com/wechaty/wechaty-plugin-contrib
 - 发布一篇Wechaty相关博客：https://github.com/wechaty/wechaty.github.io
-……
+- ……
 
 ### 3.如何通过发布一篇博客成为 Wechaty Contributor？
