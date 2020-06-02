@@ -46,21 +46,17 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 #### 2.免费Token：参与开源激励计划
 ##### 2.1.流程概述  
 1. 领取 15 天免费 Token 用于 MVP 版本开发（关键评价指标：是否填写开源激励计划申请表和项目信息）  
-2. 领取长期有效 Token 用于项目长期维护（关键评价指标：是否提交开源代码的Github public repo 并在 README 中添加 Wechaty 项目标识和开源激励计划标识）
-3. 进入 Wechaty 核心群并与主创团队交流（关键评价指标：是否在wechaty.github.io提交博客介绍项目情况）
+2. 领取长期有效 Token 并成为 Wechaty Contributor（关键评价指标：是否在wechaty.github.io提交博客介绍项目情况）
 
 ##### 2.2.填写开源激励计划申请表和项目信息
-为了参与开源激励计划，需要开发者分别填写两个表单，填写完成后联系Juzi BOT（微信号：botorange_yeah）或等待其主动联系均可。  
-其一，直接填写： [句子互动 Wechaty Token 申请审核表 ](https://juzibot.wjx.cn/jq/55789515.aspx)。
-其二，在Support Developers表格最下方，使用英文填写要申请的项目信息： [Support Developers](https://github.com/juzibot/Welcome/wiki/Support-Developers)。  
-需要注意，其并非在当前 wiki 界面或直接在此页面footer处添加信息，而是在Support Developers页面内的表格中填写。  
+为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：botorange_yeah）或等待其主动联系均可。  
+直接填写： [Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：botorange_yeah）将依照开源激励计划申请表中的联系方式主动联系。  
-在确认开发场景目前没有完整的解决方案，需要使用 Wechaty 、且不涉及色情、赌博、暴力及其他灰色场景、并愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
+在确认开发者愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
 审核将尽量在当天进行，未通过的审核将有明确说明，反之则只是在审核进度中，耐心等待即可。  
-##### 2.4.提交源代码后领取长期使用 Token ：成为开源激励计划长期参与者
+##### 2.4.提交源代码后领取长期使用 Token ：成为 Wechaty Contributor
 在提供有效期 15 天的 Token 后，我们期待开发者将 MVP （最小可行化产品）代码在 Github 中开源，并储存在一个 public repo 中。  
-句子互动将其 fork 后，对应代码将被大量开发者关注，有机会扩大您的影响力。我们也将同时为您提供 1 年有效期的 Token，并在到期之后可以继续无限期续时。  
 此外，开发者需要在 README 最显著位置（通常为标题旁）添加：  
 ```
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
@@ -68,15 +64,13 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 ``` 
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 [![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)   
-##### 2.5.在 Wechaty 社区提交博客并加入核心群：成为 Wechaty 核心参与者
 在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.github.io)中即可。  
-提交博客之后，将成为 Wechaty 的核心 contributor，将被Juzi BOT（微信号：botorange_yeah）拉入 Wechaty 核心群，与 Wechaty 的开发者们进行更深度的交流沟通。
+具体细节可见：[如何成为 Wechaty Contributor](https://github.com/juzibot/Welcome/wiki/How-to-be-a-Wechaty-Contributor)
+提交博客之后，将成为 Wechaty 的核心 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
 <br>
 #### 3.付费Token：直接咨询商务购买
 ##### 3.1.填写 Token 申请审核表
 请按照提示填写 [句子互动 Wechaty Token 申请审核表 ](https://juzibot.wjx.cn/jq/55789515.aspx)。
-##### 3.2.领取 3 天的试用 Token
-句子互动为非开源激励计划开发者亦提供 3 天有效期的免费试用，帮助开发者确认产品的可用性。
 ##### 3.3.支付并获取长期 Token
 支付相关政策信息，请在 Juzi BOT（微信号：botorange_yeah）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
 <br>
