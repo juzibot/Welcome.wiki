@@ -30,7 +30,7 @@
 
 #### 0.摘要
 本文档将包括：Wechaty 的 API 中英文文档、各个项目链接、多个协议的使用说明、Web协议不能使用情况下如何申请其他协议Token等内容。
-本文档将定期更新，提问之前请按照目录，筛选阅读，如果其不能解决你的问题，可以在Wechaty Developers' Home 开发者社群提问，或直接与 Juzi BOT（微信号：botorange_yeah）进行沟通。
+本文档将定期更新，提问之前请按照目录，筛选阅读，如果其不能解决你的问题，可以在Wechaty Developers' Home 开发者社群提问，或直接与 Juzi BOT（微信号：juzibot）进行沟通。
 
 #### 1.Token 的功能和申请
 ##### 1.1.Token 能够做什么？
@@ -52,7 +52,7 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：juzibot）或等待其主动联系均可。  
 直接填写： [Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
-在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：botorange_yeah）将依照开源激励计划申请表中的联系方式主动联系。  
+在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：juzibot）将依照开源激励计划申请表中的联系方式主动联系。  
 在确认开发者愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
 开源激励计划的 Token 为 padplus 协议，目前主要支持 node.js 的开发，如果想要使用 Java / Python / Go 进行开发，可以申请 Donut Token，其针对多语言进行了优化，但需要进行付费购买。    
 ##### 2.4.提交源代码后领取长期使用 Token ：成为 Wechaty Contributor
@@ -69,7 +69,7 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 提交博客之后，将成为 Wechaty 的核心 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
 <br>
 #### 3.付费Token：直接咨询商务购买
-支付相关政策信息，请在 Juzi BOT（微信号：botorange_yeah）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
+支付相关政策信息，请在 Juzi BOT（微信号：juzibot）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
 <br>
 #### 4.更多常见问题
 
