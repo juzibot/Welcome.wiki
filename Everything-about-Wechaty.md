@@ -49,7 +49,7 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 2.1.2.领取长期有效 Token 并成为 Wechaty Contributor（关键评价指标：是否为 Wechaty社区贡献代码）  
 
 ##### 2.2.填写开源激励计划申请表和项目信息
-为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：botorange_yeah）或等待其主动联系均可。  
+为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：juzibot）或等待其主动联系均可。  
 直接填写： [Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：botorange_yeah）将依照开源激励计划申请表中的联系方式主动联系。  
