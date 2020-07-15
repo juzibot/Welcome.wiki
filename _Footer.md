@@ -1,1 +1,1 @@
-一名python爱好者	打算做一个微信机器人，可以订阅公众号的消息
+I am going to develop a personal robot chat robot using wechaty to share official account pages. https://wechaty.js.org/v/zh/example
