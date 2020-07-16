@@ -149,3 +149,4 @@ Here is the developer list who have already got the free token:
 |![Darren](https://avatars0.githubusercontent.com/u/5728274?s=460&v=4) <br /> [周小董](https://github.com/zhouxinfei)|python爱好者|打算做一个微信机器人，可以订阅微信公众号等功能|
 |![CavonCheng](https://avatars3.githubusercontent.com/u/30438622?s=460&u=d3bfe0b501bbaa4898789468b980bf6d8ffd7ffc&v=4)<br /> [CavonCheng](https://github.com/CavonCheng)|独立全栈开发者in Shandong（Java, Python, Nodejs, Php）|我要通过wechaty制作一个机器人，实现现有业务系统和个人微信、微信群的通信，并且监控业务系统状态。|
 |![jiubujian](https://avatars1.githubusercontent.com/u/39307035?s=400&v=4)<br /> [jiubujian](https://github.com/jiubujian)|喜欢折腾的python爱好者|通过wechaty管理群，每日播报，进群管理，退群监控，群备忘录等|
+|![lucifer1004](https://avatars0.githubusercontent.com/u/13583761?s=460&v=4)<br /> [lucifer1004](https://github.com/lucifer1004)|Ph.D @ Peking University|I plan to develop a tomatodo app on Wechat based on Wechaty and Xstate.|
