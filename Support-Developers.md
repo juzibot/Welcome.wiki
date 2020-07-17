@@ -150,3 +150,4 @@ Here is the developer list who have already got the free token:
 |![CavonCheng](https://avatars3.githubusercontent.com/u/30438622?s=460&u=d3bfe0b501bbaa4898789468b980bf6d8ffd7ffc&v=4)<br /> [CavonCheng](https://github.com/CavonCheng)|独立全栈开发者in Shandong（Java, Python, Nodejs, Php）|我要通过wechaty制作一个机器人，实现现有业务系统和个人微信、微信群的通信，并且监控业务系统状态。|
 |![jiubujian](https://avatars1.githubusercontent.com/u/39307035?s=400&v=4)<br /> [jiubujian](https://github.com/jiubujian)|喜欢折腾的python爱好者|通过wechaty管理群，每日播报，进群管理，退群监控，群备忘录等|
 |![lucifer1004](https://avatars0.githubusercontent.com/u/13583761?s=460&v=4)<br /> [lucifer1004](https://github.com/lucifer1004)|Ph.D @ Peking University|I plan to develop a tomatodo app on Wechat based on Wechaty and Xstate.|
+|![ActingCute](https://avatars2.githubusercontent.com/u/31761994?s=460&u=0b72776b695a320a5fa3fd67b5bd0bfe02bd7976&v=4)<br /> [ActingCute](https://github.com/ActingCute)| 前端爱好者，二次元 |我希望通过wechaty制作一个聊天机器人插件，该机器人能查星座，讲笑话，在群里能欢迎新人，玩成语接龙等游戏等|
