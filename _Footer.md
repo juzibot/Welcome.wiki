@@ -1,1 +1,1 @@
-I am going to develop a personal robot chat robot using wechaty to share official account pages. https://wechaty.js.org/v/zh/example
+我希望将一个聊天机器人封装成一个插件，该机器人能查星座，讲笑话，在群里能欢迎新人，玩成语接龙等游戏等
