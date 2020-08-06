@@ -78,7 +78,42 @@ Wechaty 同时推出【开源激励计划2.0】，如果开发者能够为Wechat
 依照你所提交的任务详情，我们将为你提供15天有效期的试用 Token，以支持你提交 MVP 代码并成为 Wechaty Contributor。
 
 
-### 登录常见问题问题
+### 账号及登录常见问题
+
+#### Token能做什么？
+Token 是 Wechaty 的 Puppet 和云服务对接时的授权信息。 在设置了 Token 后，每个 Token 将可以使得一个微信号以 iPad、Windows 或 Mac 登录的方式进行登录，避免了既有网页端登录受限的问题。
+
+#### Token 与微信号的关系是什么？
+每个 Token 可以使得一个微信号登录，如果希望多个号同时登录，需要获取多个 Token 。 但 Token 不与微信号绑定，即可以多个号不同时段轮流使用一个 Token 进行登录。
+
+#### 免费 Token 和付费 Token 的区别？
+免费 Token 与付费 Token 完全相同，仅仅来源方式不同。 免费 Token 基于开源激励计划申请得到，详见https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty；付费 Token 为直接按月支付云服务费用，可以添加Juzibot（微信号：juzibot）。
+
+#### 如何申请 Token？
+领取 15 天免费 Token 用于 MVP 版本开发（关键评价指标：是否填写开源激励计划申请表和项目信息）
+
+https://github.com/wechaty/wechaty/wiki/Wechaty-Developer-Program
+
+领取长期有效 Token 并成为 Wechaty Contributor （关键评价指标：是否为 Wechaty 社区贡献代码）
+
+也可以微信搜索：juzibot 添加好友申请token.
+
+#### 如果padplus每天存在掉线问题怎么办？
+1. 先检查padplus版本，若版本低于0.3.0请更新。
+2. 检查是否指定了name属性。
+3. 观察掉线设备号，看看是否有发生变化，可以通过退出后再次登录，反复两到三次来观察。
+
+```
+npm install wechaty@latest   
+npm install wechaty-puppet-padplus@latest
+```
+
+#### 登录地址显示为北京，数据是否经过句子互动服务器？
+为了最大程度地服务开发者，句子互动的padplus协议和macpro协议均通过服务器中转数据的方式，模拟iPad和Mac登录进行处理。  
+数据不可避免地经过句子互动服务器，但句子互动同时承诺保持最大程度的自律，不以任何方式访问用户数据。
+
+
+### 微信风控相关问题
 
 #### 如何检测微信号是否支持web版？
 1. 打开官方微信web版：https://wx.qq.com/
@@ -91,24 +126,16 @@ Wechaty 同时推出【开源激励计划2.0】，如果开发者能够为Wechat
 
 https://github.com/wechaty/wechaty/issues/603  
 
-#### 如果padplus每天存在掉线问题怎么办？
-1. 先检查padplus版本，若版本低于0.3.0请更新。
-2. 检查是否指定了name属性。
-3. 观察掉线设备号，看看是否有发生变化，可以通过退出后再次登录，反复两到三次来观察。
+#### 每天可以添加多少好友？
+根据微信号权重的不同，每个号有所差异：
 
-```
-npm install wechaty@latest   
-npm install wechaty-puppet-padplus@latest
-```
+每日被动通过好友数，建议不要超过200人；
+每日主动添加好友数，建议不超过30个人。
+
 #### 依然存在每天掉线问题怎么办？
 因为微信风控策略调整，可能会导致部分账号无理由下线。  
 如果发生掉线，需要扫码重新登录，然后无操作养号一天，第一天晚上如果再次掉线，第二天再扫码登录，再养号一天，然后即可按照之前规则正常使用。  
 为了降低封号风险，我们提醒各位用户，近期适度减少主动营销行为。
-
-#### 登录地址显示为北京，数据是否经过句子互动服务器？
-为了最大程度地服务开发者，句子互动的padplus协议和macpro协议均通过服务器中转数据的方式，模拟iPad和Mac登录进行处理。  
-数据不可避免地经过句子互动服务器，但句子互动同时承诺保持最大程度的自律，不以任何方式访问用户数据。
-
 
 ### 开发常见问题
 
