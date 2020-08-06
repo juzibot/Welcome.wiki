@@ -144,6 +144,11 @@ https://github.com/wechaty/wechaty/issues/603
 
 英文版： https://wechaty.js.org/ 中文版： https://wechaty.js.org/v/zh/
 
+#### 多语言运行不了的原因是什么？
+如果你是用的是Padplus Token，请参照：https://github.com/wechaty/wechaty/issues/1985
+
+如果你想申请Donut Token并更轻松地进行开发，请在 https://github.com/wechaty/wechaty/issues/1941 进行申请。
+
 #### 如何跑起来Demo？
 从 github 上 clone wechaty 的教学代码： https://github.com/Chatie/wechaty-getting-started
 
