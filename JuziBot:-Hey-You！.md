@@ -112,5 +112,12 @@ npm install wechaty-puppet-padplus@latest
 
 ### 开发常见问题
 
+#### 如何跑起来Demo？
+Please follow the wechaty-getting-started repo at https://github.com/wechaty/wechaty-getting-started which can help you onboard in minutes.
+
+#### 如何用python跑起来？
+Please follow the python-wechaty-getting-started repo at https://github.com/wechaty/pythotn-wechaty-getting-started which can help you onboard in minutes.
+
 #### 如何进行插件开发？
 Please follow the python-wechaty-plugin-contrib repo at https://github.com/wechaty/python-wechaty-plugin-contrib which can help you onboard in minutes.
+
