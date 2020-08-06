@@ -192,18 +192,6 @@ Please follow the python-wechaty-getting-started repo at https://github.com/wech
 #### 如何进行插件开发？
 Please follow the python-wechaty-plugin-contrib repo at https://github.com/wechaty/python-wechaty-plugin-contrib which can help you onboard in minutes.
 
-#### API文档
-英文版： https://wechaty.js.org/ 中文版： https://wechaty.js.org/v/zh/
-
-#### Wechaty 项目地址
-https://github.com/wechaty/wechaty
-
-#### padplus 项目地址（基于ipad协议）
-https://github.com/wechaty/wechaty-puppet-padplus
-
-#### Wechaty 博客
-https://wechaty.github.io/
-
 #### 如何获取到用户的微信号？
 Contact.id 获取不到用户的微信号的，应该用 Contact.weixin() 获取用户的微信号。能否获取到用户的微信号，取决于你使用的是哪一个 Puppet 。
 
