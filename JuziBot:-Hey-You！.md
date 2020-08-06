@@ -78,7 +78,7 @@ Wechaty 同时推出【开源激励计划2.0】，如果开发者能够为Wechat
 依照你所提交的任务详情，我们将为你提供15天有效期的试用 Token，以支持你提交 MVP 代码并成为 Wechaty Contributor。
 
 
-### 账号及登录常见问题
+### 多协议和登录相关问题
 
 #### Token能做什么？
 Token 是 Wechaty 的 Puppet 和云服务对接时的授权信息。 在设置了 Token 后，每个 Token 将可以使得一个微信号以 iPad、Windows 或 Mac 登录的方式进行登录，避免了既有网页端登录受限的问题。
@@ -87,7 +87,9 @@ Token 是 Wechaty 的 Puppet 和云服务对接时的授权信息。 在设置�
 每个 Token 可以使得一个微信号登录，如果希望多个号同时登录，需要获取多个 Token 。 但 Token 不与微信号绑定，即可以多个号不同时段轮流使用一个 Token 进行登录。
 
 #### 免费 Token 和付费 Token 的区别？
-免费 Token 与付费 Token 完全相同，仅仅来源方式不同。 免费 Token 基于开源激励计划申请得到，详见https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty；付费 Token 为直接按月支付云服务费用，可以添加Juzibot（微信号：juzibot）。
+免费 Token 与付费 Token 完全相同，仅仅来源方式不同。 
+免费 Token 基于开源激励计划申请得到，详见https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty。   
+付费 Token 为直接按月支付云服务费用，可以添加Juzibot（微信号：juzibot）。
 
 #### 如何申请 Token？
 领取 15 天免费 Token 用于 MVP 版本开发（关键评价指标：是否填写开源激励计划申请表和项目信息）
@@ -112,6 +114,8 @@ npm install wechaty-puppet-padplus@latest
 为了最大程度地服务开发者，句子互动的padplus协议和macpro协议均通过服务器中转数据的方式，模拟iPad和Mac登录进行处理。  
 数据不可避免地经过句子互动服务器，但句子互动同时承诺保持最大程度的自律，不以任何方式访问用户数据。
 
+#### wechaty 和 wechat4u 项目，有什么区别？
+wechaty 可以实现多个微信接入的方案，对外提供统一的接口，包括 web ， ipad ， ios 等等，其中 wechat4u 是 SPACELAN 写的基于 web 实现微信接入的， wechaty 可以实现用 wechaty 的接口，调用 wechat4u 的 api 。
 
 ### 微信风控相关问题
 
@@ -140,7 +144,15 @@ https://github.com/wechaty/wechaty/issues/603
 ### 开发常见问题
 
 #### 如何跑起来Demo？
-Please follow the wechaty-getting-started repo at https://github.com/wechaty/wechaty-getting-started which can help you onboard in minutes.
+从 github 上 clone wechaty 的教学代码： https://github.com/Chatie/wechaty-getting-started
+
+运行 npm install
+
+运行 npm start
+
+默认会跑起来我们的 demo 例子， demo 代码位置 : examples/starter-bot.js
+
+修改 demo 的例子，实现你自己想要的 bot 逻辑
 
 #### 如何用python跑起来？
 Please follow the python-wechaty-getting-started repo at https://github.com/wechaty/pythotn-wechaty-getting-started which can help you onboard in minutes.
@@ -148,3 +160,65 @@ Please follow the python-wechaty-getting-started repo at https://github.com/wech
 #### 如何进行插件开发？
 Please follow the python-wechaty-plugin-contrib repo at https://github.com/wechaty/python-wechaty-plugin-contrib which can help you onboard in minutes.
 
+#### API文档
+英文版： https://wechaty.js.org/ 中文版： https://wechaty.js.org/v/zh/
+
+#### Wechaty 项目地址
+https://github.com/wechaty/wechaty
+
+#### padplus 项目地址（基于ipad协议）
+https://github.com/wechaty/wechaty-puppet-padplus
+
+#### Wechaty 博客
+https://wechaty.github.io/
+
+#### 如何获取到用户的微信号？
+Contact.id 获取不到用户的微信号的，应该用 Contact.weixin() 获取用户的微信号。能否获取到用户的微信号，取决于你使用的是哪一个 Puppet 。
+
+如果使用的是 Web 版本的 Puppet ，基于网页微信的机制，大部分情况下获取不到微信号，只有一小部分用户能获取到微信号。
+
+如果使用的是 iPad 版本的 Puppet ， 是可以拿到微信号的，但是前提这个 Contact 需要和 bot 是好友关系，非好友关系是拿不到微信号的。
+
+#### 如何获取到好友和群的唯一id？
+通过 Contact.id 和 Room.id 获取好友和群的唯一 id 。不同的 Puppet ，这个唯一 id 是不同的。除此之外，还有一定重要的不同： 是否能够跨 session 依然保持不变，换句话说，当你重新登录的时候，或者切换账号登录的时候，同一个好友或者群的 id 是否唯一。不通的 Puppet 表现各不相同：
+
+基于 Web 版本的 Puppet 得到的 id 跨 session 是会变化的，所以不能被用来当做你系统的唯一标识码来使用。
+
+基于 iPad 版本的 Puppet 得到的 id 跨 session 是不会变化的，可以用来当做这个联系人的唯一标识码。相关 issue:#1644 About wxid or chatroomID
+
+#### 支持支付相关功能吗？
+支付相关 - 红包、转账、收款 等都不支持
+
+#### 支持朋友圈相关功能吗？
+后续会支持
+
+#### wechaty 是支持个人号还是公众号？
+Wechaty 以支持个人微信为主，但 Wechaty 上线了公众号Puppet，可以让你用同一套代码迁移到公众号中，详见https://github.com/wechaty/wechaty-puppet-official-account。
+此外，Windows 协议下的 Wechaty 可以支持与公众号的交互，申请详见：https://github.com/wechaty/wechaty/issues/1941
+
+#### 支持账号密码登录吗？
+我们不支持账号密码登陆，以后也不会支持。有一些 Puppet 有有通过账号密码登陆的方法的，但是我们并不打算把这个 API 开放出来，因为以下 3 个原因：
+
+有一些 Puppet 是不支持这个功能的，比如使用网页 API 的 PuppetWechat4u
+
+当你使用扫码的方式登陆的时候，你是可以保存你手机的 session 的。换句话说，你可以同时让手机和机器人同时在线。如果你使用了用户名密码登陆，那么的 session 将会失效，只有机器人微信在线，手机微信将会自动退出。
+
+通过用户名密码登陆的协议，是使用一个协议服务器来控制 iPad 微信的。如果你使用用户名密码的方式登陆，那么你就会直接把这些敏感的账号信息发给第三方的服务器，这种方式大部分用户会觉得很不舒服。
+
+#### 通过Room.find()找到的群，要是用户名或群名字有相同的会怎么办，find找到的是哪一个？
+返回找到的第一个群，排序方式是随机的。
+
+#### Room.findAll拿不到所有的群列表吗?
+Room.findAll 可以拿到所有的群，但是微信的群数据量很大，需要同步时间。无论是 web 的 puppet 还是 iPad 的 puppet 都需要一定时间来同步这部分消息，如果在同步的时候去调用 Room.findAll ，就只能拿到当前已经同步好的群。
+
+#### 重新登陆之后是否可以读到之前的消息？
+这取决于你多久之后重新启动，也取决于这条消息是否在手机上被阅读过。如果是断线重连的情况，是可以读到之前的消息的。
+
+通常情况下，机器人只能读到在线期间所有的消息。
+
+#### 如何能不多次扫码登陆机器人？
+在启动的时候可以设置 wechaty 的 name （旧版本叫 profile ） 来存储机器人的登陆信息
+登陆后会自动生成一个 *.memory-card.json 的文件，这样再次运行的时候，就不需要扫码就可以直接登陆机器人了const bot = Wechaty.instance({ name: 'your-cute-bot-name' })
+
+#### 在根目录下有一个default.memory-card.json 的文件，这个文件是干什么的？
+default.memory-card.json 会用来存储登陆信息，机器人可以通过这个文件实现自动登陆。
