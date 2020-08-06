@@ -9,7 +9,7 @@
 
 期待着与你一起做出好玩、有用的聊天机器人。
 
-### 基础话术
+### Token 申请
 
 #### 添加欢迎语-1
 你好！这里是Wechaty开源框架的运营机器人。
@@ -129,6 +129,32 @@ https://github.com/wechaty/wechaty/issues/603
 因为微信风控策略调整，可能会导致部分账号无理由下线。  
 如果发生掉线，需要扫码重新登录，然后无操作养号一天，第一天晚上如果再次掉线，第二天再扫码登录，再养号一天，然后即可按照之前规则正常使用。  
 为了降低封号风险，我们提醒各位用户，近期适度减少主动营销行为。
+
+### 开发文档
+
+#### 示例代码
+https://github.com/Chatie/wechaty-getting-started
+
+#### Padplus在多语言下运行
+https://github.com/wechaty/wechaty/issues/1985
+
+#### API 文档链接
+英文版：https://wechaty.js.org/
+中文版：https://wechaty.js.org/v/zh/
+
+#### Wechaty 项目地址
+https://github.com/wechaty/wechaty
+
+#### padplus 项目地址（基于ipad协议）
+https://github.com/wechaty/wechaty-puppet-padplus
+
+#### donut 项目地址（基于windows协议）
+https://github.com/juzibot/donut-tester
+
+#### Wechaty 博客
+https://wechaty.github.io/  
+
+
 
 ### 开发常见问题
 
