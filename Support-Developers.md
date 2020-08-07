@@ -158,3 +158,4 @@ Here is the developer list who have already got the free token:
 |![lauzhihao](https://avatars2.githubusercontent.com/u/14961045?s=460&v=4)<br /> [lauzhihao](https://github.com/jiucl)|全栈开发爱好者（C、Java、C#、Nodejs、Python、JavaScript）|我计划通过wechaty制作一个微信机器人，能够实现智能互动对话|
 |![lauzhihao](https://avatars1.githubusercontent.com/u/44015683?s=400&u=22b3e8b9c34a38621d5f30b38c518ce229f2c2a9&v=4)<br /> [lauzhihao](https://github.com/limitop)|卑微码农：java|女人都是水做的提醒女朋友日常喝水防晒，顺便在朋友群搞些趣味活动|
 |![ichelsearay](https://avatars2.githubusercontent.com/u/2162871?s=400&v=4)<br /> [ichelsearay](https://github.com/ichelsearay)|写代码的小学生|用wechaty开发打卡签到系统|
+|![gitzhou](https://avatars2.githubusercontent.com/u/1585505?s=460&v=4)<br /> [gitzhou](https://github.com/gitzhou)|gitzhou|用 wechaty 开发简易的查询问答回复工具|
