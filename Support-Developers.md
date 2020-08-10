@@ -159,7 +159,5 @@ Here is the developer list who have already got the free token:
 |![lauzhihao](https://avatars1.githubusercontent.com/u/44015683?s=400&u=22b3e8b9c34a38621d5f30b38c518ce229f2c2a9&v=4)<br /> [lauzhihao](https://github.com/limitop)|卑微码农：java|女人都是水做的提醒女朋友日常喝水防晒，顺便在朋友群搞些趣味活动|
 |![ichelsearay](https://avatars2.githubusercontent.com/u/2162871?s=400&v=4)<br /> [ichelsearay](https://github.com/ichelsearay)|写代码的小学生|用wechaty开发打卡签到系统|
 |![gitzhou](https://avatars2.githubusercontent.com/u/1585505?s=460&v=4)<br /> [gitzhou](https://github.com/gitzhou)|gitzhou|用 wechaty 开发简易的查询问答回复工具|
+|![shaozhu520](https://avatars2.githubusercontent.com/u/25703905?s=60&v=4)<br /> [shaozhu520](https://github.com/shaozhu520/Appletsrqcode)|shaozhu520|通过小程序的转发 生成二维码|
 
-
-[![Powered by Wechaty](https://avatars2.githubusercontent.com/u/25703905?s=60&v=4)](https://github.com/shaozhu520/Appletsrqcode)
-[![通过小程序的转发 生成二维码](https://avatars2.githubusercontent.com/u/25703905?s=60&v=4)](https://github.com/shaozhu520/Appletsrqcode)
