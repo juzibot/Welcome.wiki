@@ -160,4 +160,6 @@ Here is the developer list who have already got the free token:
 |![ichelsearay](https://avatars2.githubusercontent.com/u/2162871?s=400&v=4)<br /> [ichelsearay](https://github.com/ichelsearay)|写代码的小学生|用wechaty开发打卡签到系统|
 |![gitzhou](https://avatars2.githubusercontent.com/u/1585505?s=460&v=4)<br /> [gitzhou](https://github.com/gitzhou)|gitzhou|用 wechaty 开发简易的查询问答回复工具|
 |![shaozhu520](https://avatars2.githubusercontent.com/u/25703905?s=60&v=4)<br /> [shaozhu520](https://github.com/shaozhu520/Appletsrqcode)|shaozhu520|通过小程序的转发 生成二维码|
+|![easeflyer](https://avatars2.githubusercontent.com/u/1797949?s=60&v=4)<br /> [easeflyer](https://github.com/easeflyer)|easeflyer|Make a WeChat toolbox, including keyword reply, automatic speech, sharing and other functions, to underpin the company's business for WeChat customer management and marketing demand
+|
 
