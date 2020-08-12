@@ -116,4 +116,4 @@ https://github.com/wechaty/wechaty-puppet-padplus
 https://github.com/juzibot/wechaty-puppet-macpro
 
 ##### 5.5.Wechaty 博客
-https://wechaty.github.io/  
+https://wechaty.js.org/  
