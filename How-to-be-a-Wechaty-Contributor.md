@@ -28,6 +28,6 @@ Wechaty 博客作为社区最核心的内容平台，期待所有 Wechaty 相关
 Wechaty 社区认为，每一篇博客的内容应该为读者提供足够的信息增量。   
 与我们期待的「Chatbot+行业/场景」「Chatbot+技术/开发」作为对照，我们可能会拒绝单纯的机器人实现、没有行业背景和相关方法论沉淀的相关博客，且可能暂时不会邀请被拒绝的博客作者成为 Wechaty Contributor。  
 #### 3.3.如何提交 Wechaty 博客
-Wechaty 博客会自动渲染https://github.com/wechaty/js.org 仓库中的内容。  
+Wechaty 博客会自动渲染https://github.com/wechaty.js.org 仓库中的内容。  
 也就是说，开发者只需按照提示，将对应博客的 Markdown 文档通过 Pull Requests 的方法提交到上述仓库中，等待社区 PMC 完成 merge 即可。  
 完成 merge 后，社区 PMC 会主动与开发者取得联系，并邀请成为 Wechaty Contributor。  
