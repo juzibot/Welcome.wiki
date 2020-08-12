@@ -64,7 +64,7 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 ``` 
 [![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
 [![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)   
-在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.github.io)中即可。  
+在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.js.org)中即可。  
 具体细节可见：[如何成为 Wechaty Contributor](https://github.com/juzibot/Welcome/wiki/How-to-be-a-Wechaty-Contributor)
 提交博客之后，将成为 Wechaty 的核心 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
 <br>
