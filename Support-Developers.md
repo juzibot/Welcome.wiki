@@ -162,4 +162,4 @@ Here is the developer list who have already got the free token:
 |![shaozhu520](https://avatars2.githubusercontent.com/u/25703905?s=60&v=4)<br /> [shaozhu520](https://github.com/shaozhu520/Appletsrqcode)|shaozhu520|通过小程序的转发 生成二维码|
 |![easeflyer](https://avatars2.githubusercontent.com/u/1797949?s=60&v=4)<br /> [easeflyer](https://github.com/easeflyer)|easeflyer|Make a WeChat toolbox, including keyword reply, automatic speech, sharing and other functions, to underpin the company's business for WeChat customer management and marketing demand|
 |![exctech](https://avatars2.githubusercontent.com/u/68763261?s=400&v=4)<br /> [exctech](https://github.com/exctech)|exctech|使用wechaty开发行情播报机器人，为群组用户提供实时行情信息|
-
+|![gileswong](https://avatars0.githubusercontent.com/u/13916856?s=60&v=4)<br /> [gileswong](https://github.com/GilesWong)|GilesWong|Using JUZI BOT to push information (weather, rain detection, rain, english test, news, etc.) to group, making wechat a productivity tool for students. |
