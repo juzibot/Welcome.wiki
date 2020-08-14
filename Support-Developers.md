@@ -163,3 +163,5 @@ Here is the developer list who have already got the free token:
 |![easeflyer](https://avatars2.githubusercontent.com/u/1797949?s=60&v=4)<br /> [easeflyer](https://github.com/easeflyer)|easeflyer|Make a WeChat toolbox, including keyword reply, automatic speech, sharing and other functions, to underpin the company's business for WeChat customer management and marketing demand|
 |![exctech](https://avatars2.githubusercontent.com/u/68763261?s=400&v=4)<br /> [exctech](https://github.com/exctech)|exctech|使用wechaty开发行情播报机器人，为群组用户提供实时行情信息|
 |![gileswong](https://avatars0.githubusercontent.com/u/13916856?s=60&v=4)<br /> [gileswong](https://github.com/GilesWong)|GilesWong|Using JUZI BOT to push information (weather, rain detection, rain, english test, news, etc.) to group, making wechat a productivity tool for students. |
+|![aturx](https://avatars1.githubusercontent.com/u/34887700?s=460&u=382ef752a7f9e4a35845008777d213f3a7089f60&v=4)<br /> [AturX](https://github.com/aturX?tab=stars)|AturX|We need a robot for out group whitch is a Blockchain DAO. We want to fliter user who really like our project and want to join us , so we need to get this robot to do it. Thanks! |
+
