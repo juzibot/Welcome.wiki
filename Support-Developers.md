@@ -166,4 +166,4 @@ Here is the developer list who have already got the free token:
 |![aturx](https://avatars1.githubusercontent.com/u/34887700?s=460&u=382ef752a7f9e4a35845008777d213f3a7089f60&v=4)<br /> [AturX](https://github.com/aturX?tab=stars)|AturX|We need a robot for our group whitch is a Blockchain DAO. We want to fliter user who really like our project and want to join us , so we need to get this robot to do it. Thanks! |
 |![HolmanHuang](https://avatars2.githubusercontent.com/u/1443820?s=460&v=4)<br /> [HolmanHuang](https://github.com/HolmanHuang)|HolmanHuang| We are constructing one DAO group which have task and score system. The wechat group is first place we are developing. Now Wechaty is the best project to start this. Thanks for your kindly contribution. Thanks! |
 |![hhding](https://avatars0.githubusercontent.com/u/1860635?s=400&v=4)<br /> [hhding](https://github.com/hhding)|hhding| 做个群活动报名机器人，可以参加，取消，查看活动报名情况。 |
-
+|![suninsky](https://avatars0.githubusercontent.com/u/11813280?s=460&v=4)<br /> [hhding](https://github.com/suninsky)|Suninsky| 一个基于wechaty的简易shell |
