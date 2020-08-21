@@ -167,3 +167,4 @@ Here is the developer list who have already got the free token:
 |![HolmanHuang](https://avatars2.githubusercontent.com/u/1443820?s=460&v=4)<br /> [HolmanHuang](https://github.com/HolmanHuang)|HolmanHuang| We are constructing one DAO group which have task and score system. The wechat group is first place we are developing. Now Wechaty is the best project to start this. Thanks for your kindly contribution. Thanks! |
 |![hhding](https://avatars0.githubusercontent.com/u/1860635?s=400&v=4)<br /> [hhding](https://github.com/hhding)|hhding| 做个群活动报名机器人，可以参加，取消，查看活动报名情况。 |
 |![suninsky](https://avatars0.githubusercontent.com/u/11813280?s=460&v=4)<br /> [Suninsky](https://github.com/suninsky)|Suninsky| 一个基于wechaty的简易shell |
+|![treeguard](https://avatars0.githubusercontent.com/u/32804492?s=400&u=c39018a5f6c1f8b613b75c2734fe55c946d351f2&v=4)<br /> [Gary](https://github.com/treeguard)|Gary| 基于wechaty实现恶意广告过滤以及搬运小程序内容到微信群中 |
