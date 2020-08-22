@@ -88,8 +88,8 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 2. 若仍存在问题，欢迎在 [issue](https://github.com/wechaty/wechaty-puppet-padplus/issues) 中查找解决办法或提交新的issue。
 
 ```
-npm install wechaty@latest   
-npm install wechaty-puppet-padplus@latest
+npm install wechaty  
+npm install wechaty-puppet-padplus
 ```
 
 ##### 4.4.登录地址显示为北京，数据是否经过句子互动服务器？
