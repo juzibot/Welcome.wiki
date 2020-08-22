@@ -112,7 +112,14 @@ Tips：英文版信息更全
 - 中文版：https://wechaty.js.org/v/zh/  
 
 ##### 5.3.Wechaty 项目地址
-https://github.com/wechaty/wechaty
+- 主项目地址（NodeJs 为主要维护语言）：https://github.com/wechaty/wechaty
+- 快速开始：https://github.com/wechaty/wechaty-getting-started
+- Java地址（社区维护）：https://github.com/wechaty/java-wechaty
+- Python地址（社区维护）：https://github.com/wechaty/python-wechaty
+- Go地址（社区维护）：https://github.com/wechaty/go-wechaty
+- Scala地址（社区维护）：https://github.com/wechaty/scala-wechaty
+- donet地址（社区维护）：https://github.com/wechaty/dotnet-wechaty
+- php地址（社区维护）：https://github.com/wechaty/php-wechaty
 
 ##### 5.4.padplus 项目地址（基于ipad协议）
 https://github.com/wechaty/wechaty-puppet-padplus
