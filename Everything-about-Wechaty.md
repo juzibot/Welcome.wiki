@@ -100,8 +100,15 @@ npm install wechaty-puppet-padplus@latest
 数据不可避免地经过句子互动服务器，但句子互动会对数据进行加密处理，尽可能的保证用户数据安全，阻止任何人以任何方式访问用户数据。
 
 #### 5.开发资源
+
+##### 5.1.Wechaty 官网
+主页：https://wechaty.js.org/
+新闻：https://wechaty.js.org/news/
+博客：https://wechaty.js.org/blog/
+
 ##### 5.1.API 文档链接
-英文版：https://wechaty.js.org/
+Tips：英文版信息更全
+英文版：https://wechaty.js.org/docs/introduction/README
 中文版：https://wechaty.js.org/v/zh/
 
 ##### 5.2.Wechaty 项目地址
@@ -109,8 +116,6 @@ https://github.com/wechaty/wechaty
 
 ##### 5.3.padplus 项目地址（基于ipad协议）
 https://github.com/wechaty/wechaty-puppet-padplus
-##### 5.4.macpro 项目地址（基于mac协议）
-https://github.com/juzibot/wechaty-puppet-macpro
 
-##### 5.5.Wechaty 博客
-https://wechaty.js.org/  
+##### 5.4.donut 项目地址（基于windows协议）
+https://github.com/juzibot/donut-tester
