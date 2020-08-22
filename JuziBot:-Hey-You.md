@@ -90,15 +90,17 @@ https://github.com/wechaty/wechaty/wiki/Wechaty-Developer-Program
 
 也可以微信搜索：juzibot 添加好友申请token.
 
-### 如果padplus每天存在掉线问题怎么办？
-1. 先检查padplus版本，若版本低于0.3.0请更新。
-2. 检查是否指定了name属性。
-3. 观察掉线设备号，看看是否有发生变化，可以通过退出后再次登录，反复两到三次来观察。
+### 如果运行padplus发现报错怎么办？
+1. 先检查本地安装的padplus版本，[点击查看最新版本](https://www.npmjs.com/package/wechaty-puppet-padplus?activeTab=versions)，参考以下命令进行更新。
 
-```
-npm install wechaty@latest   
-npm install wechaty-puppet-padplus@latest
-```
+    ```
+    npm install wechaty  
+    npm install wechaty-puppet-padplus
+    ```
+2. 若仍存在问题，欢迎在 [issue](https://github.com/wechaty/wechaty-puppet-padplus/issues) 中查找解决办法或提交新的issue。
+
+### 开发过程中每次调试都要重新扫码登录怎么办？
+检查在创建bot时是否指定了name属性。详细示例参考：[https://github.com/wechaty/wechaty-puppet-padplus#example](https://github.com/wechaty/wechaty-puppet-padplus#example)
 
 ### 登录地址显示为北京，数据是否经过句子互动服务器？
 为了最大程度地服务开发者，句子互动的padplus协议和macpro协议均通过服务器中转数据的方式，模拟iPad和Mac登录进行处理。  
@@ -125,11 +127,6 @@ https://github.com/wechaty/wechaty/issues/603
 
 每日被动通过好友数，建议不要超过200人；
 每日主动添加好友数，建议不超过30个人。
-
-### 依然存在每天掉线问题怎么办？
-因为微信风控策略调整，可能会导致部分账号无理由下线。  
-如果发生掉线，需要扫码重新登录，然后无操作养号一天，第一天晚上如果再次掉线，第二天再扫码登录，再养号一天，然后即可按照之前规则正常使用。  
-为了降低封号风险，我们提醒各位用户，近期适度减少主动营销行为。
 
 ## 5.开发资源
 
