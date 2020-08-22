@@ -1,1 +1,1 @@
-I am Walker, a Front End Engineer at RICEPO in ShenZhen.	
+一位嵌入式工程师, 想搞点好玩的创意，和微信一起.	
