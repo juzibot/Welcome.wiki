@@ -1,1 +1,1 @@
-Powered By JuziBot
+Powered By [JuziBot](https://www.juzibot.com/)
