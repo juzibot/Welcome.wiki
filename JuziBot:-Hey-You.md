@@ -102,7 +102,7 @@ npm install wechaty-puppet-padplus@latest
 
 ### 登录地址显示为北京，数据是否经过句子互动服务器？
 为了最大程度地服务开发者，句子互动的padplus协议和macpro协议均通过服务器中转数据的方式，模拟iPad和Mac登录进行处理。  
-数据不可避免地经过句子互动服务器，但句子互动同时承诺保持最大程度的自律，不以任何方式访问用户数据。
+数据不可避免地经过句子互动服务器，但句子互动会对数据进行加密处理，尽可能的保证用户数据安全，阻止任何人以任何方式访问用户数据。
 
 ### wechaty 和 wechat4u 项目，有什么区别？
 wechaty 可以实现多个微信接入的方案，对外提供统一的接口，包括 web ， ipad ， ios 等等，其中 wechat4u 是 SPACELAN 写的基于 web 实现微信接入的， wechaty 可以实现用 wechaty 的接口，调用 wechat4u 的 api 。
@@ -131,30 +131,36 @@ https://github.com/wechaty/wechaty/issues/603
 如果发生掉线，需要扫码重新登录，然后无操作养号一天，第一天晚上如果再次掉线，第二天再扫码登录，再养号一天，然后即可按照之前规则正常使用。  
 为了降低封号风险，我们提醒各位用户，近期适度减少主动营销行为。
 
-## 开发文档
+## 5.开发资源
 
-### 示例代码
-https://github.com/Chatie/wechaty-getting-started
+### 5.1.Wechaty 官网 
+- 主页：https://wechaty.js.org/  
+- 新闻：https://wechaty.js.org/news/  
+- 博客：https://wechaty.js.org/blog/  
+ 
+### 5.2.API 文档链接
+Tips：英文版信息更全  
+- 英文版：https://wechaty.js.org/docs/introduction/README  
+- 中文版：https://wechaty.js.org/v/zh/  
 
-### Padplus在多语言下运行
-https://github.com/wechaty/wechaty/issues/1985
+### 5.3.Wechaty 项目地址
+- 主项目地址（NodeJs 为主要维护语言）：https://github.com/wechaty/wechaty
+- 示例代码：https://github.com/wechaty/wechaty-getting-started
+- Java地址（社区维护）：https://github.com/wechaty/java-wechaty
+- Python地址（社区维护）：https://github.com/wechaty/python-wechaty
+- Go地址（社区维护）：https://github.com/wechaty/go-wechaty
+- Scala地址（社区维护）：https://github.com/wechaty/scala-wechaty
+- donet地址（社区维护）：https://github.com/wechaty/dotnet-wechaty
+- php地址（社区维护）：https://github.com/wechaty/php-wechaty
 
-### API 文档链接
-英文版：https://wechaty.js.org/
-中文版：https://wechaty.js.org/v/zh/
-
-### Wechaty 项目地址
-https://github.com/wechaty/wechaty
-
-### padplus 项目地址（基于ipad协议）
+### 5.4.padplus 项目地址（基于ipad协议）
 https://github.com/wechaty/wechaty-puppet-padplus
 
-### donut 项目地址（基于windows协议）
+### 5.5.donut 项目地址（基于windows协议）
 https://github.com/juzibot/donut-tester
 
-### Wechaty 博客
-https://wechaty.js.org/  
-
+### 5.6.wxwork(企业微信) 项目地址（使用wechaty搭建一个企业微信机器人）
+https://github.com/juzibot/wxwork-tester
 
 
 ## 开发常见问题
@@ -168,8 +174,6 @@ https://wechaty.js.org/
 修改备注、添加好友、自动通过好友、好友列表等功能。
 
 未在上文列出的功能通常意味着不能实现（如朋友圈相关功能），但不排除尽快实现的可能。
-
-英文版： https://wechaty.js.org/ 中文版： https://wechaty.js.org/v/zh/
 
 ### 多语言运行不了的原因是什么？
 如果你是用的是Padplus Token，请参照：https://github.com/wechaty/wechaty/issues/1985
