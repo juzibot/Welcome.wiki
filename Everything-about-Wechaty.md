@@ -101,13 +101,13 @@ npm install wechaty-puppet-padplus@latest
 
 #### 5.开发资源
 
-##### 5.1.Wechaty 官网
+##### 5.1.Wechaty 官网 
 主页：https://wechaty.js.org/  
 新闻：https://wechaty.js.org/news/  
 博客：https://wechaty.js.org/blog/  
  
 ##### 5.2.API 文档链接
-Tips：英文版信息更全
+Tips：英文版信息更全  
 英文版：https://wechaty.js.org/docs/introduction/README  
 中文版：https://wechaty.js.org/v/zh/  
 
