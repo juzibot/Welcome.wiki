@@ -102,20 +102,23 @@ npm install wechaty-puppet-padplus@latest
 #### 5.开发资源
 
 ##### 5.1.Wechaty 官网
-主页：https://wechaty.js.org/
-新闻：https://wechaty.js.org/news/
-博客：https://wechaty.js.org/blog/
-
-##### 5.1.API 文档链接
+主页：https://wechaty.js.org/  
+新闻：https://wechaty.js.org/news/  
+博客：https://wechaty.js.org/blog/  
+ 
+##### 5.2.API 文档链接
 Tips：英文版信息更全
-英文版：https://wechaty.js.org/docs/introduction/README
-中文版：https://wechaty.js.org/v/zh/
+英文版：https://wechaty.js.org/docs/introduction/README  
+中文版：https://wechaty.js.org/v/zh/  
 
-##### 5.2.Wechaty 项目地址
+##### 5.3.Wechaty 项目地址
 https://github.com/wechaty/wechaty
 
-##### 5.3.padplus 项目地址（基于ipad协议）
+##### 5.4.padplus 项目地址（基于ipad协议）
 https://github.com/wechaty/wechaty-puppet-padplus
 
-##### 5.4.donut 项目地址（基于windows协议）
+##### 5.5.donut 项目地址（基于windows协议）
 https://github.com/juzibot/donut-tester
+
+##### 5.6.wxwork(企业微信) 项目地址（使用wechaty搭建一个企业微信机器人）
+https://github.com/juzibot/wxwork-tester
