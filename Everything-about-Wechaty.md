@@ -20,7 +20,6 @@
   - [4.2.如果padplus每天存在掉线问题怎么办？](#42如果padplus每天存在掉线问题怎么办)
   - [4.3.确认无误后，依然存在每天掉线问题怎么办？](#43确认无误后依然存在每天掉线问题怎么办)
   - [4.4.登录地址显示为北京，数据是否经过句子互动服务器？](#44登录地址显示为北京数据是否经过句子互动服务器)
-  - [4.5.登录地址显示为北京，数据是否经过句子互动服务器？](#45登录地址显示为北京数据是否经过句子互动服务器)
 - [5.开发资源](#5开发资源)
   - [5.1.API文档链接：](#51API文档链接)
   - [5.2.Wechaty 项目地址](#52wechaty-项目地址)
@@ -113,7 +112,7 @@ Tips：英文版信息更全
 
 ##### 5.3.Wechaty 项目地址
 - 主项目地址（NodeJs 为主要维护语言）：https://github.com/wechaty/wechaty
-- 快速开始：https://github.com/wechaty/wechaty-getting-started
+- 示例代码：https://github.com/wechaty/wechaty-getting-started
 - Java地址（社区维护）：https://github.com/wechaty/java-wechaty
 - Python地址（社区维护）：https://github.com/wechaty/python-wechaty
 - Go地址（社区维护）：https://github.com/wechaty/go-wechaty
