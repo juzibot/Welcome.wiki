@@ -63,7 +63,7 @@ Wechaty 同时推出【开源激励计划2.0】，如果开发者能够为Wechat
 
 Juzibot 提供  5 * 10 小时在线服务，周一至周五（国家法定节假日除外），10:00-20:00
 1. 添加 `juzibot` 为微信好友，成功填写开源激励计划申请表和项目信息的开发者，即可领取 15 天免费 Token 用于 MVP 版本开发。
-2. 15天内，提交到 wechaty 的任何一个项目下的 pull request 被 merge 即可成为 wechaty 的 contributor，可以领取对应时长的 Token。最简单的方式是在 wechaty 的博客项目下发表一篇博客，博客项目地址： https://github.com/wechaty/wechaty.js.org
+2. 15天内，提交到 wechaty 的任何一个项目下的 pull request 被 merge 即可成为 wechaty 的 contributor，可以领取对应时长的 Token。最简单的方式是在 wechaty 的博客项目下发表一篇博客，博客项目地址： https://github.com/wechaty/wechaty.js.org  
 在wechaty（wechaty.js.org）博客审核通过后，Wechaty社区会提供 3 个月有效期 Token；每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
 
 更多 Token 信息详细见： https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty
