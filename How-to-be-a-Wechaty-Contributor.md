@@ -31,5 +31,4 @@ Wechaty 社区认为，每一篇博客的内容应该为读者提供足够的信
 Wechaty 博客会自动渲染https://github.com/wechaty.js.org 仓库中的内容。  
 也就是说，开发者只需按照提示，将对应博客的 Markdown 文档通过 Pull Requests 的方法提交到上述仓库中，等待社区 PMC 完成 merge 即可。  
 完成 merge 后，社区 PMC 会主动与开发者取得联系，并邀请成为 Wechaty Contributor。  
-在wechaty（wechaty.js.org）博客审核通过后，Wechaty 社区会提供3个月有效期 Token 。  
-每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
+在wechaty（wechaty.js.org）博客审核通过后，每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
