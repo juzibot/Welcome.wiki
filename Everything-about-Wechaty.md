@@ -68,8 +68,7 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.js.org)中即可。  
 具体细节可见：[如何成为 Wechaty Contributor](https://github.com/juzibot/Welcome/wiki/How-to-be-a-Wechaty-Contributor)
 提交博客之后，将成为 Wechaty 的 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
-在wechaty（wechaty.js.org）博客审核通过后，Wechaty 社区将为开发者提供3个月有效期 Token。  
-每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
+在wechaty（wechaty.js.org）博客审核通过后，每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
 <br>
 #### 3.付费Token：直接咨询商务购买
 支付相关政策信息，请在 Juzi BOT（微信号：juzibot）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
