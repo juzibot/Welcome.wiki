@@ -1,1 +1,0 @@
-Powered By [JuziBot](https://www.juzibot.com/)　-　[FAQ](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)
