@@ -170,3 +170,4 @@ Here is the developer list who have already got the free token:
 |![treeguard](https://avatars0.githubusercontent.com/u/32804492?s=400&u=c39018a5f6c1f8b613b75c2734fe55c946d351f2&v=4)<br /> [Gary](https://github.com/treeguard)|Gary| 基于wechaty实现恶意广告过滤以及搬运小程序内容到微信群中 |
 |![raymondjiangkw](https://avatars.githubusercontent.com/RaymondJiangkw)<br /> [RaymondJiangkw](https://github.com/RaymondJiangkw)| Student, majoring in CS and having great passion for innovation. |Develop a robot, aiming at filtering out important messages from notify-groups and helping manager to solve Call-the-Roll issue.|
 |![kris](https://avatars2.githubusercontent.com/u/32316949?s=400&v=4) <br />[kris](https://github.com/kris-yi)|一个小小的个人开发者| 基于wechaty实现自动同意好友请求、管理群成员、入群欢迎语 |
+|![Qijie](https://avatars1.githubusercontent.com/u/21985140?s=460&v=4) <br />[Qijie](https://github.com/LynnRobert)|一个卑微的班长，正在试图用wechaty分担一部分工作| 基于wechaty实现定时提醒班级成员，自动统计已经填报了信息的人数并且通知到未能及时回复的同学。 |
