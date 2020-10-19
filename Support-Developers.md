@@ -175,3 +175,4 @@ Here is the developer list who have already got the free token:
 |![uohziyoam](https://avatars2.githubusercontent.com/u/34019895?s=460&u=16c7e46aefcf356b665a5762e68a2d379e2d5eaa&v=4) <br />[uohziyoam](https://github.com/uohziyoam)|An engineer in Boston| 跨时区的自动化作业任务安排工具。 |
 |![joey](https://avatars2.githubusercontent.com/u/1532022?s=460&u=5ebcdb33e02b23d5b49d6684f942a37501a26ad5&v=4) <br />[joey](https://github.com/wxluckly)|个人开发者| 为群内的用户提供问题解答的功能 |
 |![joey](https://avatars1.githubusercontent.com/u/8565674?s=460&u=3235fb9830281c0044ab78cc0a9c34d5c2d05916&v=4) <br />[xiuchanghu](https://github.com/xiuchanghu)|xiuchanghu| I want to delvelop a wechat prm that can turns wechat into a personal relationship management system. |
+|![joey](https://avatars1.githubusercontent.com/u/14972920?s=460&u=12869ecc135c3532a778a4d99190291ef48dafb3&v=4) <br />[skyvow](https://github.com/xiuchanghu)|我是一个小胖子，没事就摸肚子| 基于wechaty实现自动回复的机器人 |
