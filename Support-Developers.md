@@ -180,3 +180,4 @@ Here is the developer list who have already got the free token:
 |![fchangjun](https://avatars2.githubusercontent.com/u/9472901?s=60&v=4)<br /> [fchangjun](https://github.com/fchangjun)|个人开发者|基于wechatt实现聊天机器人管理系统|
 |![tfssweb](https://avatars1.githubusercontent.com/u/31152757?s=460&u=8c9ef703e8406a5db40c070354e4fe5d564140aa&v=4)<br /> [tfssweb](https://github.com/tfssweb)|个人开发者|基于wechatt实现具体业务报警|
 |![WangTg](https://avatars0.githubusercontent.com/u/35247123?s=400&u=b0f1dee4c98fe34f775f52683352f82f21c35ad7&v=4)<br />[WangTg](https://github.com/WangTiangou)|肥宅一枚，十分懒惰|实现微信群聊小助手|
+|![Jojo](https://avatars3.githubusercontent.com/u/11592539?s=460&u=ee1f268228f54258140b604a4c0745da10d9a9ca&v=4)<br />[JOJO](https://github.com/fidoChou)|A FE DEV |I wanna greet my friend everyday ～|
