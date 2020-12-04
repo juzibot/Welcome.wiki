@@ -183,3 +183,4 @@ Here is the developer list who have already got the free token:
 |![Jojo](https://avatars3.githubusercontent.com/u/11592539?s=460&u=ee1f268228f54258140b604a4c0745da10d9a9ca&v=4)<br />[JOJO](https://github.com/fidoChou)|A FE DEV |I wanna greet my friend everyday ～|
 |![凉菜](https://avatars3.githubusercontent.com/u/31359947?s=460&v=4)<br /> [凉菜](https://github.com/liuchunlang)|个人开发者|基于wechatt实现四川农业大学二课信息推送机器人|
 |![sunchaser](https://cdn.jsdelivr.net/gh/sunchaser-lilu/sunchaser-cdn@master/images/hexo-theme-sunchaser/avatar.png)<br /> [sunchaser](https://github.com/sunchaser-lilu)|个人开发者|基于wechaty实现每天定时给女朋友发送早安午安晚安|
+|![Sosohime](https://avatars1.githubusercontent.com/u/13673257?s=460&u=015d302cbbd0bfa74addf203e85c42ec01a80827&v=4)<br /> [sosohime](https://github.com/sosohime)|不算开发|基于wechaty的智能聊天机器人，包括不限于彩虹屁、火星文、翻译、彩票号码随机等功能|
