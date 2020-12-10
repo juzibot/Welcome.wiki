@@ -186,3 +186,4 @@ Here is the developer list who have already got the free token:
 |![sunchaser](https://cdn.jsdelivr.net/gh/sunchaser-lilu/sunchaser-cdn@master/images/hexo-theme-sunchaser/avatar.png)<br /> [sunchaser](https://github.com/sunchaser-lilu)|个人开发者|基于wechaty实现每天定时给女朋友发送早安午安晚安|
 |![Sosohime](https://avatars1.githubusercontent.com/u/13673257?s=460&u=015d302cbbd0bfa74addf203e85c42ec01a80827&v=4)<br /> [sosohime](https://github.com/sosohime)|不算开发|基于wechaty的智能聊天机器人，包括不限于彩虹屁、火星文、翻译、彩票号码随机等功能|
 |![mumup](https://avatars2.githubusercontent.com/u/13028241?s=460&u=766b4360a6cd5759f3c5bfb083415659560b4249&v=4)<br /> [mumup](https://github.com/mumup)|个人开发者|基于wechaty实现了群聊的成语接龙，看图猜成语，图灵机器人等功能|
+|![Hging](https://avatars3.githubusercontent.com/u/3881112?s=60&v=4)<br /> [mumup](https://github.com/mumup)|个人开发者|基于wechaty实现Uniswap交易成交提醒功能|
