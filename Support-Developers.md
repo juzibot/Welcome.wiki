@@ -188,3 +188,4 @@ Here is the developer list who have already got the free token:
 |![mumup](https://avatars2.githubusercontent.com/u/13028241?s=460&u=766b4360a6cd5759f3c5bfb083415659560b4249&v=4)<br /> [mumup](https://github.com/mumup)|个人开发者|基于wechaty实现了群聊的成语接龙，看图猜成语，图灵机器人等功能|
 |![Hging](https://avatars3.githubusercontent.com/u/3881112?s=60&v=4)<br /> [Hging](https://github.com/hging)|个人开发者|基于wechaty实现Uniswap交易成交提醒功能|
 |![Hyde](https://avatars2.githubusercontent.com/u/2841405?s=460&u=3b369ebeb5da1f0dad4a69f79b2143b8ee73f1cc&v=4)<br /> [Hyde](https://github.com/HydeDeng)|I am a full-stack engineer, almost 10 years developing experience, I'm researching Robot now. |base on wechaty, I want to use Robot to implement order from chatroom. and chatroom management. thx.|
+|![allran](https://avatars2.githubusercontent.com/u/2162871?s=400&v=4)<br /> [allran](https://github.com/allran/wechatmanager.git)|个人开发者|基于wechaty实现了关爱好友，图灵机器人等功能|
