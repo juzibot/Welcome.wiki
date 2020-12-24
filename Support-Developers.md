@@ -192,3 +192,4 @@ Here is the developer list who have already got the free token:
 |![HarrisonQI](https://avatars3.githubusercontent.com/u/33210899?s=400&u=291478cdae30ff2229f4dabe299273c4e3e7f7e3&v=4)<br /> [HarrisonQI](https://github.com/HarrisonQi)|Full stack developer|Provide group members with the latest product discount information to help them save money|
 |![cocoakekeyu](https://avatars0.githubusercontent.com/u/4177398?s=460&u=6d938871de5c34e94c84de78799a4bc29ef50b1b&v=4)<br /> [cocoakekeyu](https://github.com/cocoakekeyu)|开发小兵|提供一个日程提醒机器人，给一些需要接入的人固定的日程提醒，如信用卡还款。未来可以提供开放接口定制提醒事项。|
 |![lovejin52022](https://avatars2.githubusercontent.com/u/18703189?s=60&v=4)<br /> [lovejin52022](https://github.com/lovejin52022)|个人开发者|编写一个功能，供用户通过微信转发消息给企业微信或个人微信号，进行获取用户转发的链接或信息，进行存储，供用户查看，以及向用户发送一些推荐信息。。|
+|![Flicker](https://avatars1.githubusercontent.com/u/9433534?s=460&v=4)<br /> [FlickerMi](https://github.com/FlickerMi)|个人开发者|基于wechaty实现用户消息接收，处理后推送聚合信息的机器人|
