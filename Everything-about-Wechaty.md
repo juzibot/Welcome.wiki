@@ -56,20 +56,20 @@ Juzi.BOT 公司为 [Wechaty Developer Program](https://wechaty.js.org/docs/devel
 
 ##### 2.2.填写开源激励计划申请表和项目信息
 为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：juzibot）或等待其主动联系均可。  
-直接填写： [Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
+直接填写： [Juzi.BOT: Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：juzibot）将依照开源激励计划申请表中的联系方式主动联系。  
 在确认开发者愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
-开源激励计划的 Token 为 padplus 协议，目前主要支持 node.js 的开发，如果想要使用 Java / Python / Go 进行开发，可以申请 Donut Token，其针对多语言进行了优化，但需要进行付费购买。    
+开源激励计划的 Token 为 WxWork/Donut/Pad 协议，目前主要支持 node.js 的开发，如果想要使用 Java / Python / Go 进行开发，可以申请 Donut Token，其针对多语言进行了优化，但需要进行付费购买。    
 ##### 2.4.提交源代码后领取长期使用 Token ：成为 Wechaty Contributor
 在提供有效期 15 天的 Token 后，我们期待开发者将 MVP （最小可行化产品）代码在 Github 中开源，并储存在一个 public repo 中。  
 此外，开发者需要在 README 最显著位置（通常为标题旁）添加：  
 ```
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
-[![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://wechaty.js.org)
+[![Wechaty Developer Program](https://img.shields.io/badge/Wechaty-Developer%20Program-green.svg)](https://wechaty.js.org/docs/developer-program)
 ``` 
-[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://github.com/chatie/wechaty)
-[![Wechaty开源激励计划](https://img.shields.io/badge/Wechaty-开源激励计划-green.svg)](https://github.com/juzibot/Welcome/wiki/Everything-about-Wechaty)   
+[![Powered by Wechaty](https://img.shields.io/badge/Powered%20By-Wechaty-green.svg)](https://wechaty.js.org)
+[![Wechaty Developer Program](https://img.shields.io/badge/Wechaty-Developer%20Program-green.svg)](https://wechaty.js.org/docs/developer-program)   
 在完成了MVP版本的产品后，可以将完整产品博客发布在 Wechaty 社区中。具体而言，通过Pull Requests按照之前开发者的提交格式，发布在[Wechaty Blog](https://github.com/wechaty/wechaty.js.org)中即可。  
 具体细节可见：[如何成为 Wechaty Contributor](https://github.com/juzibot/Welcome/wiki/How-to-be-a-Wechaty-Contributor)
 提交博客之后，将成为 Wechaty 的 contributor，将被社区 PMC 拉入 Wechaty Contributor 群，与 Wechaty 的开发者们进行更深度的交流沟通。
