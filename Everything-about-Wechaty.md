@@ -47,6 +47,9 @@ Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证�
 免费 Token 基于开源激励计划申请得到，详见下文「2.如何申请免费 Token」；付费 Token 为直接按月支付云服务费用，详见下文「3.如何申请付费 Token」。
 <br>
 #### 2.免费Token：参与开源激励计划
+
+Juzi.BOT 公司为 [Wechaty Developer Program](https://wechaty.js.org/docs/developer-program/) 提供支持，开发者可以通过发布开源项目来加入激励计划。
+
 ##### 2.1.流程概述  
 2.1.1.领取 15 天免费 Token 用于 MVP 版本开发（关键评价指标：是否填写开源激励计划申请表和项目信息）  
 2.1.2.领取一年免费 Token 并成为 Wechaty Contributor（关键评价指标：是否为 Wechaty社区贡献代码）  
