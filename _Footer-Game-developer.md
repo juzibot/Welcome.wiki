@@ -1,0 +1,1 @@
+I want to use wechaty to realize some small functions that can be used in life, make daily life more interesting and smarter.
