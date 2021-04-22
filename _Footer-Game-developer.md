@@ -1,1 +1,1 @@
-I want to use wechaty to realize some small functions that can be used in life, make daily life more interesting and smarter.
+实现一个定时发送消息提醒该做某些事的机器人
