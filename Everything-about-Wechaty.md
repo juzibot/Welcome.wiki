@@ -36,7 +36,7 @@ Juzibot 的工作时间：提供 5 * 10 小时在线服务，周一至周五（�
 #### 1.Token 的功能和申请
 ##### 1.1.Token 能够做什么？
 
-Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证技术，可以使用第三方的 [Wechaty Puppet Service](https://wechaty.js.org/docs/puppet-servies/) 服务。Wechaty 社区中，提供 Puppet Service 的第三放，称之为 Wechaty Puppet Service Provider 。句子互动公司是 Wechaty PadPlus, WxWork, Donut 等 Puppet Service 的 Provider，提供对应 Puppet Service 的 Token ，实现开发者可以使用对应的协议服务。
+Token 是 Wechaty 开放源代码项目中，所设计和支持的一种认证技术，可以使用第三方的 [Wechaty Puppet Service](https://wechaty.js.org/docs/puppet-servies/) 服务。Wechaty 社区中，提供 Puppet Service 的第三方，称之为 Wechaty Puppet Service Provider 。句子互动公司是 Wechaty PadPlus, WxWork, Donut 等 Puppet Service 的 Provider，提供对应 Puppet Service 的 Token ，实现开发者可以使用对应的协议服务。
 
 在设置 Token 后，每个 Token 将可以使得一个微信号以 iPad 或 Mac 登录的方式进行登录，避免了既有网页端登录受限的问题。
 ##### 1.2.Token 与微信号的关系是什么？
