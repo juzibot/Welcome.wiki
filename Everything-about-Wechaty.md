@@ -58,6 +58,7 @@ Juzi.BOT 公司为 [Wechaty Contributor Program](https://wechaty.js.org/docs/con
 ##### 2.2.填写开源激励计划申请表和项目信息
 为了参与开源激励计划，需要开发者填写表单，扫描以下二维码联系Juzi BOT或等待其主动联系均可。 
 ![img_v2_46efef98-4651-4708-8717-10d70f7d846g](https://user-images.githubusercontent.com/13669999/209790574-77b26bc7-669b-4e1e-a1ba-7114acdc271d.png)
+
 直接填写： [Juzi.BOT: Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
 在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT 将依照开源激励计划申请表中的联系方式主动联系。  
