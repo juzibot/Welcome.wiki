@@ -29,7 +29,8 @@
 
 #### 0.摘要
 本文档将包括：Wechaty 的 API 中英文文档、各个项目链接、多个协议的使用说明、Web协议不能使用情况下如何申请其他协议Token等内容。
-本文档将定期更新，提问之前请按照目录，筛选阅读，如果其不能解决你的问题，可以在Wechaty Developers' Home 开发者社群提问，或直接与 Juzi BOT（微信号：juzibot）进行沟通。
+本文档将定期更新，提问之前请按照目录，筛选阅读，如果其不能解决你的问题，可以在Wechaty Developers' Home 开发者社群提问，或扫描以下二维码直接与 Juzi BOT 进行沟通。
+![img_v2_46efef98-4651-4708-8717-10d70f7d846g](https://user-images.githubusercontent.com/13669999/209790574-77b26bc7-669b-4e1e-a1ba-7114acdc271d.png)
 
 Juzibot 的工作时间：提供 5 * 10 小时在线服务，周一至周五（国家法定节假日除外），10:00-20:00
 
@@ -55,10 +56,11 @@ Juzi.BOT 公司为 [Wechaty Contributor Program](https://wechaty.js.org/docs/con
 2.1.2.领取一年免费 Token 并成为 Wechaty Contributor（关键评价指标：是否为 Wechaty社区贡献代码）  
 
 ##### 2.2.填写开源激励计划申请表和项目信息
-为了参与开源激励计划，需要开发者填写表单，联系Juzi BOT（微信号：juzibot）或等待其主动联系均可。  
+为了参与开源激励计划，需要开发者填写表单，扫描以下二维码联系Juzi BOT或等待其主动联系均可。 
+![img_v2_46efef98-4651-4708-8717-10d70f7d846g](https://user-images.githubusercontent.com/13669999/209790574-77b26bc7-669b-4e1e-a1ba-7114acdc271d.png)
 直接填写： [Juzi.BOT: Wechaty 开源激励计划2.0申请表 ](https://juzibot.wjx.cn/jq/80103105.aspx)。  
 ##### 2.3.通过审核后领取 15 天试用 Token ：成为开源激励计划试用开发者
-在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT（微信号：juzibot）将依照开源激励计划申请表中的联系方式主动联系。  
+在收到开源激励计划申请表和 Github 项目信息后，Juzi BOT 将依照开源激励计划申请表中的联系方式主动联系。  
 在确认开发者愿意将最终成品代码开源同时在Wechaty社区内撰写一篇博客后，将为开发者发放一个有效期 15 天的 Token 。  
 开源激励计划的 Token 为 WxWork/Donut/Pad 协议，目前主要支持 node.js 的开发，如果想要使用 Java / Python / Go 进行开发，可以申请 Donut Token，其针对多语言进行了优化，但需要进行付费购买。    
 ##### 2.4.提交源代码后领取长期使用 Token ：成为 Wechaty Contributor
@@ -79,7 +81,8 @@ Juzi.BOT 公司为 [Wechaty Contributor Program](https://wechaty.js.org/docs/con
 在wechaty（wechaty.js.org）博客审核通过后，每在一个平台（知乎/简书/掘金等）提交一篇博客，Wechaty 社区额外提供3个月有效期 Token，凭博客链接联系JuziBOT申请 Token 时长。  
 <br>
 #### 3.付费Token：直接咨询商务购买
-支付相关政策信息，请在 Juzi BOT（微信号：juzibot）进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
+支付相关政策信息，请在扫描以下二维码联系 Juzi BOT，进行审核后，直接与 Juzi BOT 进行对接，本文将不做具体说明。
+![img_v2_46efef98-4651-4708-8717-10d70f7d846g](https://user-images.githubusercontent.com/13669999/209790574-77b26bc7-669b-4e1e-a1ba-7114acdc271d.png)
 <br>
 #### 4.更多常见问题
 
